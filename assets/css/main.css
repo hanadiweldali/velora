@@ -1,0 +1,76 @@
+i{
+    color: #a27400;
+}
+.main-color{
+  color: #a27400;
+}
+.main-bg-color{
+    background-color: #a27400;
+}
+body{
+    background-color: rgb(11, 10, 10);
+    /* height: 5000px; */
+     font-family: "Noto Serif", serif;
+  font-optical-sizing: auto;
+  
+}
+.bg_dark{
+    background-color: rgba(0, 0, 0, 0.549);
+}
+.top_20{
+    top:20px;
+}
+.btn:hover{
+    background-color: #705204;
+}
+.bg_black{
+  background-color: rgb(16, 16, 14);
+}
+/* .text_black{
+    color: rgb(16, 16, 14);
+} */
+a{
+    text-decoration: none;
+}
+.bg_dd{
+    background-color: rgb(11, 10, 10);
+}
+.page-link {
+  color: #6c757d;              
+  border-color: #6c757d;
+  background-color: transparent;
+}
+
+
+.page-link:hover {
+  color: #a27400;              
+  background-color: rgba(255, 215, 0, 0.15);
+  border-color: #a27400;
+}
+
+.page-link.active {
+  background-color: #a27400 ; 
+  border-color: #a27400 ;
+  color: #212529 ;            
+}
+
+.page-item .page-link:disabled {
+  color: #adb5bd;
+  border-color: #adb5bd;
+  opacity: 0.5;
+}
+
+
+.page-link.rounded-circle {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+}
+.btn-active:focus{
+background-color: #a27400;
+color: white;
+}
+.focus{
+background-color: #a27400;
+color: white;
+}
